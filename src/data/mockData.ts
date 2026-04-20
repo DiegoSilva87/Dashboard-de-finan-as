@@ -25,6 +25,15 @@ export const investimentosData: Investimento[] = [
   { tipo: 'Ações',          valor: 7500,  rentabilidade: -3.4, rendimento: -258, cor: '#EF4444' },
 ]
 
+export const historicoMensal = [
+  { mes: 'Nov/25', receita: 7500, gastos: 4800, patrimonio: 35000 },
+  { mes: 'Dez/25', receita: 9200, gastos: 5600, patrimonio: 37200 },
+  { mes: 'Jan/26', receita: 8000, gastos: 4900, patrimonio: 38800 },
+  { mes: 'Fev/26', receita: 8000, gastos: 5200, patrimonio: 40500 },
+  { mes: 'Mar/26', receita: 8000, gastos: 4700, patrimonio: 41800 },
+  { mes: 'Abr/26', receita: 8000, gastos: 5085, patrimonio: 43000 },
+]
+
 export const receitaMensal = 8000
 export const limiteTotalSuperfluos = 1500
 export const metaPatrimonio = 50000
